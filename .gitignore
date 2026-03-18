@@ -1,0 +1,7 @@
+node_modules/
+venv/
+_pycache_/
+*.pyc
+.env
+backend/dataset/
+*.csv

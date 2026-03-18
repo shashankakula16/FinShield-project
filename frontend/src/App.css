@@ -1,0 +1,550 @@
+/* ================= GLOBAL ================= */
+
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+
+  /* ✅ CORRECT BACKGROUND FIX */
+  background-image: url("./assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 30px;
+
+  background: rgba(0, 0, 0, 0.8);
+  border-bottom: 1px solid #00ffcc;
+
+  box-shadow: 0 0 15px rgba(0,255,204,0.3);
+}
+
+.navbar h2 {
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+.navbar a {
+  color: #ffffff;
+  margin: 0 15px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 50px;
+  color: #00ffcc;
+  text-shadow: 0 0 20px #00ffcc;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #aaa;
+}
+
+/* ================= GLASS UI ================= */
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+
+  margin: 20px;
+  padding: 20px;
+
+  border-radius: 15px;
+
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(0,255,204,0.2);
+
+  box-shadow: 0 0 20px rgba(0,255,204,0.1);
+}
+
+/* ================= GRID ================= */
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* ================= CARD ================= */
+
+.card {
+  flex: 1;
+  min-width: 200px;
+
+  padding: 20px;
+  background: #111;
+
+  border-radius: 12px;
+  border: 1px solid #00ffcc;
+
+  text-align: center;
+
+  box-shadow: 0 0 10px rgba(0,255,204,0.2);
+}
+
+/* ================= BUTTON ================= */
+
+button {
+  padding: 10px 20px;
+  background: #00ffcc;
+
+  border: none;
+  color: black;
+
+  font-weight: bold;
+  border-radius: 8px;
+
+  cursor: pointer;
+  margin-top: 10px;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00ffaa;
+  box-shadow: 0 0 10px #00ffcc;
+}
+
+/* ================= INPUT ================= */
+
+input {
+  padding: 10px;
+  width: 250px;
+
+  margin: 10px;
+
+  border-radius: 5px;
+  border: none;
+}
+
+/* ================= ALERT ================= */
+
+.alert {
+  background: red;
+  padding: 15px;
+
+  text-align: center;
+  font-size: 20px;
+
+  margin: 10px 0;
+
+  animation: blink 1s infinite;
+
+  border-radius: 10px;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* ================= TABLE ================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background: #00ffcc;
+  color: black;
+}
+
+td, th {
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: center;
+}
+
+/* ================= RISK METER ================= */
+
+.risk-meter {
+  width: 100%;
+  height: 12px;
+  background: #333;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.risk-fill {
+  height: 12px;
+  background: red;
+  border-radius: 10px;
+}
+
+/* ================= CHART ================= */
+
+.chart-box {
+  margin-top: 20px;
+}
+
+/* ================= LOGIN / REGISTER ================= */
+
+.auth-container {display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.auth-box {
+  background: rgba(0,0,0,0.85);
+
+  padding: 40px;
+  border-radius: 15px;
+
+  border: 1px solid #00ffcc;
+  text-align: center;
+
+  box-shadow: 0 0 20px rgba(0,255,204,0.2);
+}
+
+.auth-box h2 {
+  color: #00ffcc;
+  margin-bottom: 20px;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 30px;
+
+  background: rgba(0, 0, 0, 0.85);
+  border-bottom: 1px solid #00ffcc;
+
+  box-shadow: 0 0 20px rgba(0,255,204,0.2);
+}
+
+/* LOGO */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #00ffcc;
+
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+/* LINKS */
+.nav-links a {
+  margin: 0 15px;
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+/* BUTTONS */
+.auth-buttons button {
+  margin-left: 10px;
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* LOGIN */
+.btn-outline {
+  background: transparent;
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+}
+
+/* REGISTER */
+.btn-glow {
+  background: #00ffcc;
+  color: black;
+  box-shadow: 0 0 10px #00ffcc;
+}
+
+/* LOGOUT */
+.btn-danger {
+  background: red;
+  color: white;
+}
+/* ================= RISK METER ================= */
+
+.risk-container {
+  margin-top: 20px;
+}
+
+.risk-bar {
+  width: 100%;
+  height: 15px;
+  background: #1f2937;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.risk-fill {
+  height: 100%;
+  border-radius: 10px;
+}
+
+/* ================= STATS CARD ================= */
+
+.stats-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 20px;
+  margin: 10px;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  border-radius: 12px;
+
+  backdrop-filter: blur(10px);
+
+  transition: 0.3s;
+}
+
+.stats-card:hover {
+  transform: scale(1.05);
+}
+
+/* ICON */
+.stats-icon {
+  font-size: 30px;
+}
+
+/* CONTENT */
+.stats-content h4 {
+  color: #aaa;
+  margin: 0;
+}
+
+.stats-content h2 {
+  margin: 0;
+  color: white;
+}
+/* ================= ALERT BOX ================= */
+
+@keyframes slideIn {
+  from {
+    transform: translateX(200px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }}
+  /* ================= CHART CARD ================= */
+
+.chart-card {
+  background: rgba(255, 255, 255, 0.05);
+
+  padding: 20px;
+  margin: 15px;
+
+  border-radius: 15px;
+
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(0,255,204,0.2);
+
+  box-shadow: 0 0 15px rgba(0,255,204,0.1);
+}
+
+/* CHART AREA */
+.chart-container {
+  height: 300px;
+}
+/* ================= HOME ================= */
+
+.home-container {
+  padding: 20px;
+}
+
+/* HERO */
+.hero-section {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.glow-title {
+  font-size: 48px;
+  color: #00ffcc;
+  text-shadow: 0 0 20px #00ffcc;
+}
+
+.hero-sub {
+  color: #aaa;
+  margin-top: 10px;
+}
+
+.hero-buttons button {
+  margin: 10px;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: #00ffcc;
+  color: black;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+}
+
+/* FEATURES */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  border: 1px solid #00ffcc;
+}
+
+/* INFO */
+.info-section {
+  margin-top: 50px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.info-box {
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+}
+
+/* OVERVIEW */
+.overview-section {
+  margin-top: 50px;
+}
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.overview-card {
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  margin-top: 50px;
+  color: #777;
+}
+
+/* ================= MAP ================= */
+
+.map-container {
+  position: relative;
+  width: 100%;
+  height: 300px;
+
+  background: url("https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg");
+  background-size: cover;
+
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.map-dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+
+  background: red;
+  border-radius: 50%;
+
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.8); opacity: 0.5; }
+  100% { transform: scale(1); opacity: 1; }
+}
+/* ================= MODELS PAGE ================= */
+
+.models-page {
+  padding: 20px;
+}
+/* ================= AUTH ================= */
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.auth-box {
+  background: rgba(0,0,0,0.85);
+
+  padding: 40px;
+  border-radius: 15px;
+
+  border: 1px solid #00ffcc;
+  text-align: center;
+
+  box-shadow: 0 0 20px rgba(0,255,204,0.2);
+}
+
+.auth-box h2 {
+  color: #00ffcc;
+  margin-bottom: 20px;
+}
+
+.auth-box input {
+  display: block;
+  width: 250px;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+.auth-box button {
+  margin-top: 10px;
+  width: 100%;
+}
